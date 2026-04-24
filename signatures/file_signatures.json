@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 {
   "JPEG": {
     "header": "FFD8FF",
@@ -91,3 +92,98 @@
     "max_size_mb": 200
   }
 }
+=======
+{
+  "JPEG": {
+    "header": "FFD8FF",
+    "footer": "FFD9",
+    "extension": "jpg",
+    "description": "JPEG image file",
+    "max_size_mb": 20
+  },
+  "PNG": {
+    "header": "89504E470D0A1A0A",
+    "footer": "49454E44AE426082",
+    "extension": "png",
+    "description": "PNG image file",
+    "max_size_mb": 20
+  },
+  "PDF": {
+    "header": "255044462D",
+    "footer": "2525454F46",
+    "extension": "pdf",
+    "description": "Portable Document Format",
+    "max_size_mb": 50
+  },
+  "DOCX": {
+    "header": "504B0304",
+    "footer": "504B0506",
+    "extension": "docx",
+    "description": "Microsoft Word document (ZIP-based)",
+    "max_size_mb": 30
+  },
+  "ZIP": {
+    "header": "504B0304",
+    "footer": "504B0506",
+    "extension": "zip",
+    "description": "ZIP archive",
+    "max_size_mb": 100
+  },
+  "EXE": {
+    "header": "4D5A",
+    "footer": null,
+    "extension": "exe",
+    "description": "Windows executable (PE format)",
+    "max_size_mb": 100
+  },
+  "MP4": {
+    "header": "00000020667479706973",
+    "footer": null,
+    "extension": "mp4",
+    "description": "MP4 video file",
+    "max_size_mb": 500
+  },
+  "GIF": {
+    "header": "474946383961",
+    "footer": "003B",
+    "extension": "gif",
+    "description": "GIF image file",
+    "max_size_mb": 10
+  },
+  "BMP": {
+    "header": "424D",
+    "footer": null,
+    "extension": "bmp",
+    "description": "Bitmap image file",
+    "max_size_mb": 50
+  },
+  "SQLITE": {
+    "header": "53514C69746520666F726D6174203300",
+    "footer": null,
+    "extension": "db",
+    "description": "SQLite database (browser history, etc.)",
+    "max_size_mb": 100
+  },
+  "XLSX": {
+    "header": "504B0304",
+    "footer": "504B0506",
+    "extension": "xlsx",
+    "description": "Microsoft Excel spreadsheet",
+    "max_size_mb": 30
+  },
+  "RAR": {
+    "header": "526172211A07",
+    "footer": null,
+    "extension": "rar",
+    "description": "RAR archive",
+    "max_size_mb": 200
+  },
+  "7Z": {
+    "header": "377ABCAF271C",
+    "footer": null,
+    "extension": "7z",
+    "description": "7-Zip archive",
+    "max_size_mb": 200
+  }
+}
+>>>>>>> 1788ecad990b5f282bd05032e0795964a14cfc68
