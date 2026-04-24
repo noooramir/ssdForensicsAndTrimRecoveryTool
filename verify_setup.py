@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 """
 verify_setup.py
 ================
@@ -150,7 +149,6 @@ else:
     print(f"\n  \033[31m{failed} check(s) failed. Fix the issues above before Phase 2.\033[0m\n")
 
 sys.exit(0 if all_ok else 1)
-=======
 """
 verify_setup.py
 ================
@@ -302,4 +300,3 @@ else:
     print(f"\n  \033[31m{failed} check(s) failed. Fix the issues above before Phase 2.\033[0m\n")
 
 sys.exit(0 if all_ok else 1)
->>>>>>> 1788ecad990b5f282bd05032e0795964a14cfc68

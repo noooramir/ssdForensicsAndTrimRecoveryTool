@@ -2,7 +2,6 @@
 wear_levelling.py — Phase 4
 =============================
 Block-level entropy analysis and anti-forensics wiping pattern detection.
-<<<<<<< HEAD
 
 Member: Aabish (Member 1)
 Course: CY-2002/3006 Digital Forensics
@@ -283,28 +282,3 @@ def _deduplicate(detections, window):
         kept.append(det)
 
     return kept
-=======
-Full implementation delivered in Phase 4.
-"""
-
-
-def block_entropy(data):
-    """Compute Shannon entropy of a byte sequence. Returns float 0.0–8.0."""
-    raise NotImplementedError("Implement in Phase 4")
-
-
-def analyse_blocks(img, block_size=4 * 1024 * 1024):
-    """
-    Segment the image into blocks and compute entropy per block.
-    Returns list of dicts: [{offset, entropy}]
-    """
-    raise NotImplementedError("Implement in Phase 4")
-
-
-def detect_wiping(img, sample_size=512):
-    """
-    Detect known wiping patterns (zero-fill, 0xFF-fill, DoD alternating).
-    Returns list of dicts: [{offset, pattern}]
-    """
-    raise NotImplementedError("Implement in Phase 4")
->>>>>>> 1788ecad990b5f282bd05032e0795964a14cfc68

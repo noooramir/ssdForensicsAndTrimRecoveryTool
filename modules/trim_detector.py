@@ -3,7 +3,6 @@ trim_detector.py — Phase 3
 ============================
 TRIM status detection via zero-fill scanning of sampled sectors.
 Unallocated space enumeration via pytsk3.
-<<<<<<< HEAD
 
 Member: Aabish (Member 1)
 Course: CY-2002/3006 Digital Forensics
@@ -224,20 +223,3 @@ def _walk_directory(fs, directory, path, results, pytsk3_mod, depth=0):
 
         except Exception:
             continue  # Skip corrupted entries
-=======
-Full implementation delivered in Phase 3.
-"""
-
-
-def detect_trim(img, sample_sectors=10000):
-    """
-    Sample sectors across the image and compute the zero-fill percentage.
-    Returns dict with trim_active (bool) and trim_percentage (float).
-    """
-    raise NotImplementedError("Implement in Phase 3")
-
-
-def scan_unallocated(fs):
-    """Return list of unallocated file metadata entries from the filesystem."""
-    raise NotImplementedError("Implement in Phase 3")
->>>>>>> 1788ecad990b5f282bd05032e0795964a14cfc68

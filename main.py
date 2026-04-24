@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 """
 SSD Forensics & TRIM Recovery Tool
 ===================================
@@ -289,7 +288,6 @@ def main():
 
 if __name__ == "__main__":
     main()
-=======
 """
 SSD Forensics & TRIM Recovery Tool
 ===================================
@@ -580,4 +578,3 @@ def main():
 
 if __name__ == "__main__":
     main()
->>>>>>> 1788ecad990b5f282bd05032e0795964a14cfc68

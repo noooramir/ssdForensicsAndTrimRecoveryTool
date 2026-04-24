@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 """
 tests/test_phase1.py
 =====================
@@ -144,7 +143,6 @@ class TestRequirements:
 
     def test_construct_listed(self, requirements):
         assert "construct" in requirements
-=======
 """
 tests/test_phase1.py
 =====================
@@ -290,4 +288,3 @@ class TestRequirements:
 
     def test_construct_listed(self, requirements):
         assert "construct" in requirements
->>>>>>> 1788ecad990b5f282bd05032e0795964a14cfc68
