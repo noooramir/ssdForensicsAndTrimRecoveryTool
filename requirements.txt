@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SSD Forensics & TRIM Recovery Tool
 # CY-2002/3006 Digital Forensics - Semester Project
 #
@@ -30,3 +31,37 @@ psutil==5.9.5             # Process and system utilities (live device enumeratio
 
 # ── Data handling ──────────────────────────────────────────────
 tabulate==0.9.0           # Tabular data formatting for terminal output
+=======
+# SSD Forensics & TRIM Recovery Tool
+# CY-2002/3006 Digital Forensics - Semester Project
+#
+# Install all dependencies with:
+#   pip install -r requirements.txt
+#
+# Note: pytsk3 requires The Sleuth Kit (TSK) to be installed first.
+#   Ubuntu/Debian:  sudo apt-get install sleuthkit
+#   Windows:        https://www.sleuthkit.org/sleuthkit/download.php
+
+# ── Core forensic libraries ────────────────────────────────────
+pytsk3==20230125          # Python bindings for The Sleuth Kit (disk image parsing)
+pyewf==20231119           # EnCase E01 image support
+
+# ── File identification ────────────────────────────────────────
+python-magic==0.4.27      # File type detection via libmagic (MIME types)
+
+# ── Binary parsing ─────────────────────────────────────────────
+construct==2.10.68        # Declarative binary structure parsing (MBR, GPT, NTFS)
+
+# ── Report generation ──────────────────────────────────────────
+reportlab==4.0.4          # PDF report generation
+Jinja2==3.1.2             # HTML report templating
+
+# ── Terminal output ────────────────────────────────────────────
+colorama==0.4.6           # Cross-platform coloured terminal output
+
+# ── System information ─────────────────────────────────────────
+psutil==5.9.5             # Process and system utilities (live device enumeration)
+
+# ── Data handling ──────────────────────────────────────────────
+tabulate==0.9.0           # Tabular data formatting for terminal output
+>>>>>>> 1788ecad990b5f282bd05032e0795964a14cfc68
