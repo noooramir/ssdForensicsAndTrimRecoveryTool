@@ -16,6 +16,8 @@ from typing import Any, Dict, List, Optional, Set, Tuple
 
 import pytsk3
 
+__all__ = ["run", "verify_image_hash", "open_image", "list_files", "display_results"]
+
 
 def verify_image_hash(image_path: str) -> str:
     """

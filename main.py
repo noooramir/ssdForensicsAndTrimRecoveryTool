@@ -193,6 +193,21 @@ def run_analysis(args):
         status(f"Phase 2 error: {e}", "err")
         if args.verbose:
             import traceback; traceback.print_exc()
+    
+    # ── Phase 2.5: Partition parsing & deleted file detection ──
+    status("Phase 2.5 — Parsing file system and detecting deleted files...", "section")
+    try:
+        from modules.partition_parser import run as parse_partitions
+        results["partition"] = parse_partitions(args.image)
+        status(f"Total files found: {len(results['partition']['all_files'])}", "ok")
+        status(f"Deleted file records: {len(results['partition']['deleted_files'])}", "ok")
+        status(f"Image SHA-256: {results['partition']['image_hash']}", "ok")
+    except ImportError:
+        status("partition_parser module not yet implemented", "warn")
+    except Exception as e:
+        status(f"Partition parsing error: {e}", "err")
+        if args.verbose:
+            import traceback; traceback.print_exc()
 
     # ── Phase 3: TRIM detection & file carving ─────────────────
     status("Phase 3 — Running TRIM analysis...", "section")
